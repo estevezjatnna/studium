@@ -1,0 +1,28 @@
+STUDIUM | Versión mejorada
+
+CONTENIDO
+- index.html: página principal.
+- css/styles.css: diseño, colores y galería visual de temas.
+- js/app.js: funciones de la aplicación.
+
+ABRIR EN TU COMPUTADORA
+1. Extrae la carpeta STUDIUM_MEJORADO.
+2. Abre la carpeta en Visual Studio Code.
+3. Abre index.html con Live Server (o ábrelo directamente en un navegador).
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crea una cuenta en GitHub si todavía no tienes una.
+2. Crea un repositorio nuevo, por ejemplo: studium.
+3. Sube index.html y las carpetas css y js. index.html debe quedar en la raíz del repositorio.
+4. En el repositorio, entra en Settings > Pages.
+5. En Build and deployment, elige Deploy from a branch.
+6. Selecciona la rama main y la carpeta /(root), y pulsa Save.
+7. Espera a que GitHub Pages publique el sitio. La dirección aparecerá en Settings > Pages.
+8. Comparte ese enlace.
+
+ESPACIOS INDIVIDUALES Y PRIVACIDAD
+STUDIUM usa LocalStorage: los datos se guardan en el navegador y dispositivo donde cada persona usa la aplicación. Por eso, varias personas pueden abrir el mismo enlace y cada una tendrá su propio conjunto de datos si utilizan navegadores o dispositivos separados. Los datos no se sincronizan entre dispositivos y no se guardan en una cuenta central.
+
+Si varias personas comparten exactamente el mismo perfil de navegador en un mismo dispositivo, compartirán también los datos locales. Para evitarlo, cada persona debe usar un perfil distinto del navegador.
+
+Haz copias de seguridad desde Personalización > Exportar copia. No guardes datos sensibles en una página pública.
