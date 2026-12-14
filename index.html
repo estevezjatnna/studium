@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171511">
+  <title>STUDIUM | Academic Workspace</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">S.</span><div><strong>STUDIUM</strong><small>ACADEMIC WORKSPACE</small></div></div>
+      <div class="side-label">ESPACIO ACADÉMICO</div>
+      <nav id="navigation">
+        <button class="nav-item active" data-section="dashboard">⌂ <span data-i18n="dashboard">Panel principal</span></button>
+        <button class="nav-item" data-section="subjects">▤ <span data-i18n="subjects">Mis materias</span></button>
+        <button class="nav-item" data-section="schedule">▦ <span data-i18n="schedule">Horarios</span></button>
+        <button class="nav-item" data-section="calendar">▣ <span data-i18n="calendar">Calendario</span></button>
+        <button class="nav-item" data-section="grades">◈ <span data-i18n="grades">Calificaciones</span></button>
+        <button class="nav-item" data-section="tasks">☷ <span data-i18n="tasks">Pendientes</span></button>
+        <button class="nav-item" data-section="notes">✎ <span data-i18n="notes">Cuaderno digital</span></button>
+        <div class="side-label secondary-label">HERRAMIENTAS</div>
+        <button class="nav-item" data-section="study">◷ <span data-i18n="study">Sala de estudio</span></button>
+        <button class="nav-item" data-section="games">✧ <span data-i18n="games">Zona interactiva</span></button>
+        <button class="nav-item" data-section="settings">⚙ <span data-i18n="settings">Personalización</span></button>
+      </nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> <span data-i18n="local">Datos guardados en este dispositivo</span></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div><div class="crumb" id="current-page">STUDIUM / PANEL PRINCIPAL</div><h1 id="page-heading">Panel principal</h1></div>
+        <div class="top-actions"><span id="current-date"></span><button class="icon-button" id="theme-toggle" title="Cambiar tema">☾</button><button class="menu-button" id="menu-toggle" aria-label="Abrir menú">☰</button></div>
+      </header>
+      <section id="content-area"></section>
+      <footer class="footer">STUDIUM <span>·</span> Tu espacio para aprender con intención.</footer>
+    </main>
+  </div>
+</body>
+</html>
